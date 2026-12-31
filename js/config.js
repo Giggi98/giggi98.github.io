@@ -43,7 +43,17 @@ window.SITE = {
     { src: 'assets/hero/07.jpg' },
     { src: 'assets/hero/08.jpg' },
     { src: 'assets/hero/09.jpg' },
-    { src: 'assets/hero/10.jpg' }
+    { src: 'assets/hero/10.jpg' },
+    // Le altre foto orizzontali, riprese dalla galleria.
+    { src: 'photos/03.jpg' },
+    { src: 'photos/08.jpg' },
+    { src: 'photos/11.jpg' },
+    { src: 'photos/12.jpg' },
+    { src: 'photos/20.jpg' },
+    { src: 'photos/26.jpg' },
+    { src: 'photos/28.jpg' },
+    { src: 'photos/35.jpg' },
+    { src: 'photos/45.jpg' }
   ],
 
   // Foto delle tappe del viaggio di nozze, mostrate quando si tocca una città sulla mappa (da una a quattro per città).
