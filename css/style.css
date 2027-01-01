@@ -869,3 +869,39 @@ a { color: inherit; }
   text-shadow: var(--shadow-text);
 }
 .footer a { text-underline-offset: .25em; }
+
+/* ───── Fiori (disegni in assets/fiori-*.webp, da tools/make_flowers.py) ───── */
+/* Apertura: due angoli opposti, come nell'invito. */
+.hero {
+  --angolo: clamp(10rem, 42vw, 24rem);
+  position: relative;
+  overflow: hidden;
+  padding-top: 3.4rem;
+  padding-bottom: calc(var(--angolo) * .55);
+}
+.hero::before, .hero::after {
+  content: "";
+  position: absolute;
+  width: var(--angolo);
+  aspect-ratio: 360 / 390;
+  background: url(../assets/fiori-angolo.webp) center / contain no-repeat;
+  pointer-events: none;
+}
+.hero::before { top: 0; left: 0; }
+.hero::after { right: 0; bottom: 0; transform: rotate(180deg); }
+
+/* Rami a cavallo tra una sezione e la precedente, alternati a sinistra e a destra. */
+#chiesa, #rsvp, #lista-nozze, #foto, .footer { position: relative; }
+#chiesa::before, #rsvp::before, #lista-nozze::before, #foto::before, .footer::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  width: clamp(8.5rem, 34vw, 19rem);
+  aspect-ratio: 272 / 170;
+  background: url(../assets/fiori-ramo.webp) center / contain no-repeat;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+#rsvp::before, #foto::before { left: 0; }
+#chiesa::before, #lista-nozze::before, .footer::before { right: 0; transform: translateY(-50%) scaleX(-1); }
